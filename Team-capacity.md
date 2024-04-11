@@ -1,0 +1,7 @@
+Sprint 1 
+
+<img width="607" alt="Skärmavbild 2024-04-11 kl  15 16 16" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/d8510b43-9da4-4af4-8ef9-3a3aaf262eb2">
+
+Sprint 2
+
+<img width="602" alt="Skärmavbild 2024-04-11 kl  15 15 33" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/d1e1fad1-8845-4fa8-b912-682d5eaa7615">
