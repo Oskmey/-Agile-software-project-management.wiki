@@ -8,5 +8,5 @@ Sprint two
 
 Sprint three
 
-<img width="827" alt="Sprint three burn up" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/fe112499-bdad-4543-80be-ec8b4ddc8e17">
+<img width="828" alt="Sprint three burn up" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/6a7a28d6-8eb5-4b9a-83c3-d7bf88c19799">
 
