@@ -347,9 +347,49 @@ Make them interactable
 ## Estimate: 
 5
 
+# User story 16
+As a gamer who likes progression
+
+I want to be able to unlock different levels
+
+so that I feel that the game has variety and progress
+
+## Acceptance criteria: 
+Add one more level
+
+## Tasks 
+Create a basic tile map for the new world
+
+The player should be able to move in this world as well
+
+## Estimate
+8
+
+# User story 17
+As a game developer
+
+I want a bug-free game
+
+So that I can play the game without encountering bugs
+
+## Acceptance criteria: 
+The encountred issues in the MVP should be fixed
+
+## Tasks 
+Being able to fish more than once
+
+Having consistent controls across different devices (as well as same input system)
+
+Having a structured project.
+
+## Estimate
+5
+
 # User story 18
 As a experienced gamer
+
 I want a start screen
+
 so that the games satisfies my expectations
 
 ## Acceptance criteria: 
@@ -357,41 +397,140 @@ A start screen is added to the game, with a start, quit, how to play and options
 
 ## Tasks 
 Create start screen
+
 Add how to play button
+
 Add start button
+
 Add quit button
+
 Add options button
+
+## Estimate
+3
 
 # User story 19
 As a person who likes coffee 
+
 I want to be able to pause the game
+
 So that I can take coffee breaks whenever I want
 
 ## Acceptance criteria: 
 A clickable pause symbol that pauses the game.
 
 ## Tasks:
-Create a symbol for pause.
-Make it clickable.
-Make sure you can pause without destroying the rest of the game.
-Make sure you can resume.
+Create a symbol for pause
+
+Make it clickable
+
+Make sure you can pause without destroying the rest of the game
+
+Make sure you can resume
 
 ## Estimate: 
-5
+3
 
 # User story 20
 As a gamer who likes audio
+
 I want the game to have good sound effects
-so that I feel more immersed in the game.
+
+so that I feel more immersed in the game
 
 ## Acceptance criteria: 
-There should be well fitting sound effects for interactions.
+There should be well fitting sound effects for interactions
 
 ## Tasks:
-Implement fitting sound effects for interaction between world and player.
-Implement fitting sound effects for interaction between objects in the world.
+Implement fitting sound effects for interaction between world and player
+
+Implement fitting sound effects for interaction between objects in the world
 
 ## Estimate: 
 5
+
+# User story 21
+As a gamer who likes audio
+
+I want the game to have matching background music
+
+so that I feel more immersed in the game
+
+## Acceptance criteria: 
+There should be background music that fits the theme of each screen/no music for some screens
+
+## Tasks:
+Implement fitting background music(might change depending on screens)
+
+## Estimate: 
+3
+
+# User story 22
+As a graphic designer
+
+I want animations for recycling
+
+so that the game is more fun
+
+## Acceptance criteria: 
+There should be an animation for recycling
+
+## Tasks:
+Edit the sprite so that it recycles
+
+Make the animations for recycling
+
+Connect the animations with recycling functionality
+
+## Estimate: 
+2
+
+# User story 23
+As an environmentalist gamer
+
+I want a dedicated page for reading more about the trash
+
+So that I can deepen my learning about them.
+
+## Acceptance criteria: 
+There is a screen which can be accessed from the main menu displaying all facts about trash as well as providing all information about the sources. The page should be readable.
+
+## Tasks:
+Create a new screen with textfields
+
+The textfields can display facts about trash
+
+Other textfields can display the sources
+
+A new button from the main menu which leads to the new view
+
+## Estimate: 
+5
+
+
+# User story 24
+As a lawyer
+
+I want a credits screen
+
+so that I know what sprites and other things that is created by others
+
+## Acceptance criteria: 
+A button that takes you to a screen that shows the assets we have used
+
+## Tasks:
+Add "credits" button on home screen
+
+Button should take you to a new page
+
+Add assets to screen
+
+A new button from the main menu which leads to the new view
+
+## Estimate: 
+3
+
+
+
 
 
