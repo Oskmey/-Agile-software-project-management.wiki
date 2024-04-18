@@ -130,7 +130,7 @@ Add icons to PET bottle
 2
 
 
-# User story 5.C
+# User story 5c
 
 As someone who is interested in learning more about the pollution of the oceans
 
@@ -151,6 +151,66 @@ Add an icon to the Electric scooter
 
 ## Estimate: 
 2
+
+# User story 5d
+As someone who is interested in learning more about the pollution of the oceans
+
+I want many types of trash in the game and information about that trash
+
+so that I can learn about what trash is polluting the ocean and how it affects it
+
+## Acceptance criteria: 
+Car tire type trash exists and has different points/value as well as facts/info
+
+## Tasks:
+Add information about car tires in the ocean
+
+Add a fishing spawn rate/rarity
+
+Add an icon to the car tire
+
+## Estimate: 
+1
+
+# User story 5e
+As someone who is interested in learning more about the pollution of the oceans
+
+I want many types of trash in the game and information about that trash
+
+so that I can learn about what trash is polluting the ocean and how it affects it
+
+## Acceptance criteria: 
+Plastic spoon type trash exists and has different points/value as well as facts/info
+
+## Tasks:
+Add information about plastic spoons in the ocean
+
+Add a fishing spawn rate/rarity
+
+Add an icon to the plastic spoon
+
+## Estimate: 
+1
+
+# User story 5f
+As someone who is interested in learning more about the pollution of the oceans
+
+I want many types of trash in the game and information about that trash
+
+so that I can learn about what trash is polluting the ocean and how it affects it
+
+## Acceptance criteria: 
+Glass bottle type trash exists and has different points/value as well as facts/info
+
+## Tasks:
+Add information about glass bottles in the ocean
+
+Add a fishing spawn rate/rarity
+
+Add an icon to the glass bottle
+
+## Estimate: 
+1
 
 # User story 6
 As a simulation-role-playing gamer
