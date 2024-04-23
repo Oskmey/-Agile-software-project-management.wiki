@@ -1,8 +1,12 @@
-Sprint one
+## Sprint one
+
+This week we had a lot do in with the setup for the project, such as project scope and social contract. We did manage to meet our sprint goal which wasn't very high.
 
 <img width="604" alt="Skärmavbild 2024-04-11 kl  15 21 44" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/c7192927-9f43-4632-9e74-9d740fbf0e64">
 
-Sprint two
+## Sprint two
+
+This week we are just lagging a bit behind on finishing a few user stories. Some are nearly finished and some are in review. Next weeks velocity will probably be much higher.
 
 <img width="595" alt="Sprint three Velocity " src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/4035201f-74f6-4d27-bd08-27cfa44b4dc9">
 
