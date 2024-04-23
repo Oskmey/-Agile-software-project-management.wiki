@@ -1,6 +1,6 @@
 ## Sprint one
 
-It was hard to predict how many story points we were gonna finish each week so we went quite linear in our "required burn".
+It was hard to predict how many story points we were gonna finish each week so we went quite linear in our "required burn". The purple "Done" dot should be on zero. 
 
 <img width="825" alt="Skärmavbild 2024-04-10 kl  14 18 25" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/18f6fc43-e56e-4a0b-b99d-e51282439c7f">
 
