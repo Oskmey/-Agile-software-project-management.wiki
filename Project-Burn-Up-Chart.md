@@ -1,12 +1,18 @@
-Sprint one
+## Sprint one
+
+It was hard to predict how many story points we were gonna finish each week so we went quite linear in our "required burn".
 
 <img width="825" alt="Skärmavbild 2024-04-10 kl  14 18 25" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/18f6fc43-e56e-4a0b-b99d-e51282439c7f">
 
-Sprint two
+## Sprint two
+
+Added a few user stories and added them to the "points target".
 
 <img width="830" alt="Sprint two burn up" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/05683138-5b4d-45a4-b3b3-000362ceec35">
 
-Sprint three
+## Sprint three
+
+Added a few user stories and added them to the "points target".
 
 <img width="828" alt="Sprint three burn up" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/6a7a28d6-8eb5-4b9a-83c3-d7bf88c19799">
 
