@@ -18,6 +18,9 @@ Added a few user stories and added them to the "points target".
 
 ## Sprint four
 
+We are still lagging a bit behind but the "Done" curve is going steeper upwards towards the "Required Burn", which is good. And the "Total story points" is not going as steep upwards, so that is also good.
+
+<img width="824" alt="Skärmavbild 2024-04-24 kl  11 10 31" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/9312169f-2a1c-487c-9df8-22ce6dd77858">
 
 
 
