@@ -10,3 +10,7 @@ This week we are just lagging a bit behind on finishing a few user stories. Some
 
 <img width="595" alt="Sprint three Velocity " src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/4035201f-74f6-4d27-bd08-27cfa44b4dc9">
 
+## Sprint three
+
+This week's velocity is much higher. We probably expected it to be even higher but looking at this chart we feel we made good progress
+this week.
