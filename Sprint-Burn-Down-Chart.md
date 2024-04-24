@@ -12,4 +12,7 @@ Our goal was a bit higher this week. We ended up not being able to meet the goal
 
 ## Sprint three
 
-This week our goal was very high because we a lot of user stories left from sprint two that are nearly finished. That's why we had such a steep burn goal the first day.
+This week our goal was very high because we a lot of user stories left from sprint two that are nearly finished. That's why we had such a steep burn goal the first day. We managed to finish more story points this week, but we had the same problem as last week. A lot of stuff is nearly finished but not quite. We discussed this and feel like at the final sprint we should make sure that we don't take on too many new story points and finish the ones we have.
+
+<img width="711" alt="Skärmavbild 2024-04-24 kl  11 04 03" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/46a9b6d9-ec48-4dd2-be9f-941ee5f4835e">
+
