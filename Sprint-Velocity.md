@@ -14,3 +14,5 @@ This week we are just lagging a bit behind on finishing a few user stories. Some
 
 This week's velocity is much higher. We probably expected it to be even higher but looking at this chart we feel we made good progress
 this week.
+
+<img width="601" alt="Skärmavbild 2024-04-24 kl  11 13 50" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/2152dbc1-2607-4f21-a7bb-c20dc2107c28">
