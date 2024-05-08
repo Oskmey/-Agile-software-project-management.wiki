@@ -16,3 +16,9 @@ This week our goal was very high because we a lot of user stories left from spri
 
 <img width="711" alt="Skärmavbild 2024-04-24 kl  11 04 03" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/46a9b6d9-ec48-4dd2-be9f-941ee5f4835e">
 
+## Sprint four
+
+This sprint we again had a very high goal because of things not being finished in the last sprint. We managed to finish a lot of it but unfortunately not everything. For sprint five we will be a bit more careful of taking on to many story points since it is our last sprint
+
+<img width="716" alt="Skärmavbild 2024-05-08 kl  11 44 20" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/24485985-e35f-4b8c-ae8f-22979487a326">
+
