@@ -16,3 +16,9 @@ This week's velocity is much higher. We probably expected it to be even higher b
 this week.
 
 <img width="595" alt="Skärmavbild 2024-04-24 kl  11 18 25" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/f0028504-518b-4c42-89f2-b2b7e66d26de">
+
+## Sprint four
+
+This week we have a great velocity, however we also had a lot of points from sprint three that were almost finished. Regardless, great work everyone!
+
+<img width="600" alt="Skärmavbild 2024-05-08 kl  11 55 35" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/434b06d0-9c94-41fd-afea-0e9208732da1">
