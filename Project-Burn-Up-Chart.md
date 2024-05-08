@@ -22,6 +22,12 @@ We are still lagging a bit behind but the "Done" curve is going steeper upwards 
 
 <img width="824" alt="Skärmavbild 2024-04-24 kl  11 10 31" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/9312169f-2a1c-487c-9df8-22ce6dd77858">
 
+## Sprint five
+
+This week we added a lot of story points. However, we do not expect to finish all of them at the end of this last sprint! The reason for the amount of story points is because we want to show that the project is extendable and that we don't have a finished product after just 5 sprints. We are getting closer to keeping up with the "Done" curve, but as mentioned we expect to finish quite a large amount of story points from the 215. We will provide a final chart after sprint five.
+
+<img width="822" alt="Skärmavbild 2024-05-08 kl  11 54 52" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/64445eeb-8e80-441a-85fd-baf7b857e51e">
+
 
 
 
