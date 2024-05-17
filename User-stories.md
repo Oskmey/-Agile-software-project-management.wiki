@@ -707,6 +707,25 @@ Add a way to skip the tutorial
 ## Estimate:
 13
 
+# User story 31
+As a gamer who likes customizability
+
+I want to be able to customise my controls
+
+So that I can change them to fit my playstyle
+
+## Acceptance criteria:
+The player should be able to change all controls to hotkeys that they want
+
+## Tasks:
+
+Show controls in the settings menu
+Allow them to be changed in the settings menu
+If controls are still shown in the How to play screen, then they should also update when changing controls.
+
+## Estimate:
+13
+
 # User story 32
 As a gamer who likes statistics
 
@@ -722,6 +741,62 @@ Add a way to display stats
 
 ## Estimate: 
 5
+
+# User story 33
+As an impatient gamer
+
+I want to know how long the loading will take
+
+So that I can not get board while waiting for parts of the game to load
+
+## Acceptance criteria: 
+When loading scenes in the game there should be a loading screen
+
+## Tasks:
+Create a loading screen
+ 
+Add the loading screen so that it shows up when loading different scenes
+
+## Estimate: 
+3
+
+# User story 34
+As an environmentalist gamer
+
+I want a dedicated page for reading more about the trash that is more navigable.
+
+So that I can easily deepen my learning about them.
+
+## Acceptance criteria: 
+The wiki page should better group the categories so that you can browse per category.
+
+## Tasks:
+Seperate the categories into seperate containers.
+ 
+Added a way to select each category.
+
+## Estimate: 
+3
+
+
+# User story 35
+As an environmentalist gamer
+
+I want to recycle based on what type of trash it is
+
+So that I can be more aware of the type recycling machines to use
+
+## Acceptance criteria: 
+Each recycling machine should have acceptable trash categories it can take in
+
+## Tasks:
+Check the trash categories when recycling
+
+Some way to see what types of trash a recycling machine can recycle
+
+Recycling machines has a list of acceptable trash categories
+## Estimate: 
+8
 
 # User story 36
 As a person with with vision impairment
