@@ -613,6 +613,43 @@ Change from player pref system
 ## Estimate: 
 8
 
+# User story 26
+As a gamer
+
+I want to be able to save
+
+So that I can keep my progress between game sessions as well as having multiple save files
+
+## Acceptance criteria: 
+
+The game should be able to save and load multiple save files
+
+## Tasks:
+
+Create save file menu
+ 
+Modify the save system to account for multiple save files.
+
+## Estimate: 
+5
+
+# User story 27
+
+As a console gamer
+
+I want to be able to play the game with a controller
+
+So that I can play the game in my preferred playstyle
+
+## Acceptance criteria: 
+
+The entire game should be able to be accessed using a controller as the input method
+
+## Tasks
+
+Add support for controller controls in-game
+
+Add support for controls controls in menus
 
 # User story 28
 As a gamer who likes customizability
@@ -631,6 +668,76 @@ Update settings menu
 
 ## Estimate: 
 5
+
+# User story 29
+As a new gamer
+
+I want to be able to see what you do in the game
+
+So that I understand how to play it
+
+## Acceptance criteria: 
+The player should get an idea of how to play the game by looking in the how to play screen
+
+## Tasks:
+Explain what you do in the game in the how to play menu. For example, what the goal is and what each interactable tile does.
+
+Explain the controls in the how to play menu
+
+## Estimate: 
+3
+
+# User story 30
+
+As a new gamer
+
+I want to be able to understand what you do in the game
+
+So that I understand how you play it
+
+## Acceptance criteria:
+The game should start with a tutorial if you choose new game. It should also be skippable for players that already know what they should be doing in the game
+
+## Tasks:
+
+Add a tutorial when starting a new game.
+
+Add a way to skip the tutorial
+
+## Estimate:
+13
+
+# User story 32
+As a gamer who likes statistics
+
+I want to be able to see my game stats
+
+So that I can see what I have accomplished
+
+## Acceptance criteria: 
+The player should see various game stats in some way. Some examples of stats to show are: current money, total money gained, total money spent, caught trash, how many items have been purchased, etc.
+
+## Tasks:
+Add a way to display stats
+
+## Estimate: 
+5
+
+# User story 36
+As a person with with vision impairment
+
+I want contrast between text and background
+
+so that I can take part of the information
+
+## Acceptance criteria: 
+More contrast between the text and background in the wiki pop-up
+
+## Tasks:
+Change color of the prefab
+
+## Estimate: 
+1
 
 
 
