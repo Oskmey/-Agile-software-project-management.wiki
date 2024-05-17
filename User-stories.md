@@ -567,7 +567,6 @@ A new button from the main menu which leads to the new view
 ## Estimate: 
 5
 
-
 # User story 24
 As a lawyer
 
@@ -589,6 +588,50 @@ A new button from the main menu which leads to the new view
 
 ## Estimate: 
 3
+
+# User story 25
+As a gamer
+
+I want to be able to save
+
+So that I can keep my progress between game sessions
+
+## Acceptance criteria: 
+The game should be able to save and load game data
+
+## Tasks:
+Change from player pref system
+
+ Make the game be able to save money
+
+ Make the game be able to save inventory
+
+ Make the game be able to save trash stats
+
+ Make the game be able to save player position
+
+## Estimate: 
+8
+
+
+# User story 28
+As a gamer who likes customizability
+
+I want to be able to change the game’s settings
+
+So that I can change the settings to fit my preferences
+
+## Acceptance criteria: 
+The player should be able to change some setting in a menu. This should cause the game to behave differently in some way.
+
+## Tasks:
+Implement toggleable settings for music and sound effects.
+
+Update settings menu
+
+## Estimate: 
+5
+
 
 
 
