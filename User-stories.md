@@ -242,14 +242,14 @@ I want a store
 so that I can spend my money to get things
 
 ## Acceptance criteria: 
-A shop exists where the player can spend its money to buy things
+A shop exists where the player can spend its money to buy a thing
 
 ## Tasks:
 Create a shop interface
 
 Create a way to access the store in the world
 
-Be able to buy items from the store for money
+Be able to buy something from the store for money
 
 ## Estimate: 
 8
