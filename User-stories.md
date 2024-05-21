@@ -718,7 +718,9 @@ The player should be able to change all controls to hotkeys that they want
 ## Tasks:
 
 Show controls in the settings menu
+
 Allow them to be changed in the settings menu
+
 If controls are still shown in the How to play screen, then they should also update when changing controls.
 
 ## Estimate:
