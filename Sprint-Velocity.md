@@ -22,3 +22,9 @@ this week.
 This week we have a great velocity, however we also had a lot of points from sprint three that were almost finished. Regardless, great work everyone!
 
 <img width="600" alt="Skärmavbild 2024-05-08 kl  11 55 35" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/434b06d0-9c94-41fd-afea-0e9208732da1">
+
+## Sprint five
+
+Final sprin we managed to finish 50 story points. Again we had a few that was left on the Kanban board from last sprint which makes the total very high precisely like sprint four. But we also feel that our process has improved and if we were to continue the project this would probably be standard, or even increasing every sprint.
+
+<img width="599" alt="Skärmavbild 2024-05-17 kl  15 10 05" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/c23a4ba1-f30e-4cf4-a886-4c4d37d006cf">
