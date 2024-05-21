@@ -584,8 +584,6 @@ Button should take you to a new page
 
 Add assets to screen
 
-A new button from the main menu which leads to the new view
-
 ## Estimate: 
 3
 
