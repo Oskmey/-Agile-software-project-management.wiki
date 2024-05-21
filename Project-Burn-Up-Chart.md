@@ -29,5 +29,12 @@ This week we added a lot of story points. However, we do not expect to finish al
 <img width="822" alt="Skärmavbild 2024-05-08 kl  11 54 52" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/64445eeb-8e80-441a-85fd-baf7b857e51e">
 
 
+## Final chart after sprint five
+
+We finished the story point goal we had for sprin four which we are very happy with. As mentioned earlier we did not expect to finish all story points that we added last week. Overall we are very happy with the amount of story points we managed to finish and we are happy with the outcome of our project.
+
+<img width="822" alt="Skärmavbild 2024-05-17 kl  15 09 59" src="https://github.com/Oskmey/-Agile-software-project-management/assets/117045239/bd5a6749-9566-4519-8d7e-3c4a937f541a">
+
+
 
 
