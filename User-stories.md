@@ -262,14 +262,14 @@ I want to be able to unlock different levels
 so that I feel that the game has variety and progress
 
 ## Acceptance criteria: 
-Add at least one more level 
+Add a world map with different levels on that can be traveled to
 
 ## Tasks:
 Create a map
 
-A player should be able to buy the new world in the shop
-
 A player should be able to travel between worlds
+
+A player should be able to buy the new world in the shop
 
 ## Estimate: 
 13
